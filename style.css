@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(50, 46, 73);
+  font-family: Arial;
+}
+
+#ui {
+  margin: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+button {
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  background: rgb(41, 36, 68);
+}
+
+canvas {
+  background: url("images/bg.jpg") center/cover;
+  border: 2px solid rgb(41, 36, 68);
+}
